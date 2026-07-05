@@ -201,7 +201,7 @@ https://templatemo.com/tm-597-neural-glass
      gap: 12px;
      font-size: 28px;
      font-weight: bold;
-     background: linear-gradient(45deg, #e0a3ff, #ff69b4);
+     background: linear-gradient(45deg, #ba31ff, #ffffff);
      -webkit-background-clip: text;
      background-clip: text;
      -webkit-text-fill-color: transparent;
@@ -215,11 +215,11 @@ https://templatemo.com/tm-597-neural-glass
  .logo-icon {
      width: 40px;
      height: 40px;
-     filter: drop-shadow(0 0 10px #e0a3ff);
+     filter: drop-shadow(0 0 10px #3d84ff);
 }
  @keyframes logoGlow {
      0%, 100% {
-         filter: drop-shadow(0 0 10px #e0a3ff);
+         filter: drop-shadow(0 0 10px #ffffff);
     }
      50% {
          filter: drop-shadow(0 0 20px #ff69b4);
